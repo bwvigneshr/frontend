@@ -1,0 +1,266 @@
+/* ---------- Main App Layout Styles ---------- */
+.mj-app-root {
+  display: flex;
+  width: 1080px;
+  min-height: 660px;
+  background: rgba(18, 22, 40, 0.98);
+  border-radius: 2.5rem;
+  box-shadow: 0 20px 64px #3356ff33, 0 1.5px 20px #3ae6b033;
+  margin: 48px auto;
+  overflow: hidden;
+}
+.mj-app-left {
+  flex: 0 0 320px;
+  background: rgba(18, 22, 40, 0.98);
+  border-right: 2px solid #33486644;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 36px 32px 32px 38px;
+  min-height: 620px;
+  position: relative;
+}
+.mj-app-logo-bar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 18px;
+}
+.mj-app-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 19px;
+  background: #fff;
+  filter: drop-shadow(0 2px 7px #3ae6b088);
+}
+.mj-app-brand {
+  color: #fff;
+  font-size: 1.45rem;
+  font-weight: 900;
+  letter-spacing: 1.7px;
+  text-shadow: 0 2px 14px #3356ff44;
+}
+.mj-app-upload-btn {
+  border-radius: 1.6rem !important;
+  background: linear-gradient(90deg, #3356ff 0%, #34e6b0 100%) !important;
+  font-weight: 700;
+  font-size: 1.04rem;
+  color: #fff !important;
+  box-shadow: 0 2px 12px #3356ff33;
+  padding: 0 26px;
+  height: 44px;
+  width: 100%;
+  margin-bottom: 14px;
+  transition: background 0.14s, color 0.13s;
+}
+.mj-app-upload-btn:hover { background: linear-gradient(90deg, #3ae6b0 0%, #3356ff 100%) !important; }
+
+.mj-app-thumbnails-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  max-height: 110px;
+  overflow-y: auto;
+  margin-bottom: 28px;
+}
+.mj-app-thumb {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  border-radius: 0.9rem;
+  box-shadow: 0 1px 10px #3356ff22;
+  background: #fff2;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: box-shadow 0.18s, border 0.16s, transform 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.88;
+}
+.mj-app-thumb.selected,
+.mj-app-thumb:hover {
+  border: 2px solid #3ae6b0;
+  box-shadow: 0 3px 14px #3ae6b055;
+  opacity: 1;
+  transform: scale(1.13);
+  z-index: 2;
+}
+.mj-app-thumb-img {
+  width: 41px;
+  height: 41px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  user-select: none;
+}
+.mj-app-thumb-actions {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  top: 4px;
+  right: 4px;
+  opacity: 0.75;
+  z-index: 10;
+}
+.mj-app-thumb-actions .anticon {
+  font-size: 13px;
+  color: #fff;
+  background: #3356ff77;
+  border-radius: 50%;
+  padding: 2px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  transition: background 0.13s;
+}
+.mj-app-thumb-actions .anticon:hover {
+  background: #3ae6b0cc;
+  color: #001b32;
+}
+
+.mj-app-modes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+.mj-app-mode-btn {
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 1.5rem !important;
+  padding: 0 19px;
+  background: linear-gradient(90deg, #3356ff 0%, #34e6b0 100%) !important;
+  color: #fff !important;
+  border: none;
+  box-shadow: 0 2px 12px #3356ff22;
+  transition: background 0.14s, color 0.13s, box-shadow 0.13s, transform 0.14s;
+  min-width: 120px;
+  margin-bottom: 2px;
+}
+.mj-app-mode-btn.selected,
+.mj-app-mode-btn:hover {
+  background: linear-gradient(90deg, #ffb347 0%, #a259f7 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 16px #a259f766;
+  transform: scale(1.06);
+}
+.mj-app-prompt .ant-input {
+  background: rgba(255,255,255,0.16) !important;
+  color: #14b8a6 !important;
+  border: 1.2px solid #34d399 !important;
+  border-radius: 8px;
+  font-size: 1.01rem;
+  padding: 2px 7px;
+}
+.mj-app-generate-btn {
+  font-weight: 800 !important;
+  font-size: 1.09rem !important;
+  border-radius: 1.2rem !important;
+  background: linear-gradient(90deg, #1769ff 0%, #34d399 100%) !important;
+  box-shadow: 0 2px 12px #1769ff44;
+  border: none;
+  letter-spacing: 0.7px;
+}
+.mj-app-logout {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: none !important;
+  color: #3ae6b0 !important;
+  font-weight: 700;
+  font-size: 1.07rem;
+  border: 2px solid #3ae6b0 !important;
+  border-radius: 1.5rem !important;
+  padding: 0 22px;
+  box-shadow: none;
+  transition: background 0.13s, color 0.13s, border 0.13s;
+}
+.mj-app-logout:hover {
+  background: #3ae6b0 !important;
+  color: #09192f !important;
+  border-color: #1769ff !important;
+}
+
+/* ---------- Right Panel --------------- */
+.mj-app-right {
+  flex: 1 1 0;
+  min-height: 620px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 48px 0 48px;
+  background: transparent;
+}
+.mj-app-result-panel {
+  background: rgba(255,255,255,0.94);
+  border-radius: 1.3rem;
+  box-shadow: 0 2px 18px #3356ff19;
+  padding: 30px 26px 20px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 390px;
+  max-width: 490px;
+  width: 100%;
+}
+.mj-app-result-img {
+  width: 195px;
+  height: 195px;
+  object-fit: cover;
+  border-radius: 1.1rem;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 17px #3356ff33;
+  border: 2px solid #3ae6b0;
+}
+.mj-app-result-toolbar {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+  margin-bottom: 10px;
+  justify-content: flex-end;
+  width: 100%;
+}
+.mj-app-result-text {
+  width: 100%;
+  color: #09192f;
+  font-weight: 500;
+  min-height: 62px;
+  letter-spacing: 0.04em;
+  font-size: 1.09rem;
+}
+.mj-app-noselect {
+  color: #fff;
+  font-size: 1.12rem;
+  text-align: center;
+  margin-top: 60px;
+  opacity: 0.65;
+}
+@media (max-width: 1400px) {
+  .mj-app-root { width: 99vw; }
+  .mj-app-result-panel { min-width: 0; }
+}
+@media (max-width: 900px) {
+  .mj-app-root { flex-direction: column; width: 99vw; min-height: auto; }
+  .mj-app-left { flex: none; width: 100%; border-right: none; border-bottom: 2px solid #33486644; padding: 24px 8vw; }
+  .mj-app-right { padding: 18px 6vw 0 6vw; }
+}
+@media (max-width: 700px) {
+  .mj-app-root { width: 100vw; }
+  .mj-app-result-panel { padding: 12px 4vw; }
+}
+@media (max-width: 600px) {
+  .mj-app-root { border-radius: 0; }
+  .mj-app-left, .mj-app-right { padding: 5vw !important; border-radius: 0; }
+}
+.ss-bg-content {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body {
+  overflow-x: hidden!important;
+}
